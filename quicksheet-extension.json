@@ -1,0 +1,9 @@
+{
+  "name": "quicksheet-epoch",
+  "description": "Unix timestamp converter — epoch: now | epoch: <unix> | epoch: <ISO-date> | epoch: diff | epoch: add",
+  "version": "1.0.0",
+  "author": "Deskworks",
+  "prefix": "epoch",
+  "entry": "dotnet run --project QuickSheetEpoch/QuickSheetEpoch.csproj",
+  "params": []
+}
